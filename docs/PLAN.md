@@ -1,6 +1,6 @@
 # Plan: dashboards.noletorious.com
 
-Status: agreed direction, not yet implemented. Date: 2026-12-06.
+Status: scaffold built. Date: 2026-12-06. [ARCHITECTURE.md](ARCHITECTURE.md) describes what exists.
 
 ## Goal
 
@@ -56,7 +56,7 @@ One library per chart. All go through the wrappers in `src/charts/` so they shar
 
 ## Themes
 
-Two independent settings: mode (light, dark, system) and color palette (Slate by default, plus Ocean, Forest, Ember, Violet and High contrast). The choice is saved, applied before first paint, and can be set by link (`?theme=ocean`).
+Two independent settings: mode (light, dark, system) and color palette (Slate by default, plus Ocean, Forest, Ember, Violet and High contrast). The choice is saved, applied before first paint, and can be set by link (`?palette=ocean`).
 
 Palettes belong to `@noletorious/ui`, released as v0.2.0. All changes are additive:
 
